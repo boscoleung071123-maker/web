@@ -1,0 +1,137 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#menu {
+    display: flex;
+    justify-content: flex-end;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 33.2px;
+    gap: 33.2px;
+    height: 133px;
+    list-style-type: none;
+    position: relative;
+    left: -19px;
+}
+
+ul#menu li h2 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: 6.6px;
+    left: 0px;
+}
+
+/* UI image */
+body {
+    background-color: rgb(12, 190, 249);
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    padding: 0px;
+    margin: 0px;
+    background-image: url(../Image/pixil-frame-0\ \(2\).png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+html body header h1 a img {
+    justify-content: flex-start;
+}
+
+.logo {
+    position: relative;
+    left: 13.3px;
+    bottom: -43.2px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(25, 98, 181);
+    font-size: 33.2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* background-attachment: scroll;
+    background-repeat: no-repeat;
+    margin: 0px; */
+    width: 1470px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+h1#Start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(109, 47, 255);
+    font-size: 80px;
+    margin: 0px;
+}
+
+h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+    margin: 0px;
+    padding: 0%;
+}
+
+article {
+    background-color: rgba(48, 103, 222, 0.587);
+    z-index: 3;
+    width: 1470px;
+    height: 1900px;
+    position: relative;
+    backdrop-filter: blur(4px);
+}
+
+.s1
+{
+    position: relative;
+    left: 300px;
+    bottom: -220px;
+    padding-top: 0px;
+    width: 900px;
+}
+
+#riddle
+{
+    text-align: center;
+    position: relative;
+    bottom: -470px;
+    padding-top: 350px;
+}
+
+#arr
+{
+    position: relative;
+    left: 710px;
+    bottom: -230px;
+}
+
+.start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 40px;
+    margin: 0px;
+    border-radius: 90px;
+    border-color: coral;
+    border-width: 20px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 630px;
+    bottom: -470px;
+}
+
+footer
+{
+    background-color: rgb(25, 98, 181);
+    text-align: center;
+    font-size: 13.3px;
+    position: relative;
+    padding-top: 20px;
+}

@@ -1,0 +1,174 @@
+html
+{
+    scroll-behavior: smooth;
+}
+#menu {
+    display: flex;
+    justify-content: flex-end;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 33.2px;
+    gap: 33.2px;
+    height: 133px;
+    list-style-type: none;
+    position: relative;
+    left: -19px;
+}
+
+ul#menu li h2 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: 6.6px;
+    left: 0px;
+}
+/* UI image */
+body {
+    background-color: rgb(12, 190, 249);
+    height: 1131.2px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    padding: 0px;
+    margin: 0px;
+}
+
+html body header h1 a img {
+    justify-content: flex-start;
+}
+
+.logo {
+    position: relative;
+    left: 13.3px;
+    bottom: -43.2px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(25, 98, 181);
+    font-size: 33.2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* background-attachment: scroll;
+    background-repeat: no-repeat;
+    margin: 0px; */
+    width:1470px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+/* button */
+.start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 126.4px;
+    margin: 0px;
+    border-radius: 119.7px;
+    border-color: coral;
+    border-width: 59.8px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 360px;
+    bottom: -299.4px;
+}
+
+.bosco {
+    position: relative;
+    bottom: -652.1px;
+    left: 1018.1px;
+}
+
+
+
+.cloud
+{
+    width:598.9px;
+    position: relative;
+    right: -439.1px;
+    bottom: -638.8px;
+    z-index: 88;
+}
+
+.nheregang
+{
+    position: relative;
+    bottom: -1264.3px;
+    margin: 0%;
+}
+
+
+
+/* end in here */
+
+/* article related */
+
+h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 19.9px;
+    margin: 0px;
+    padding: 0%;
+}
+
+.people
+{
+    font-size: 44.5px;
+    margin: 19.9px;
+    justify-content: flex-start;
+    position: relative;
+    bottom: -299.4px;
+}
+
+.so
+{
+    font-size: 59.22px;
+    margin: 19.9px;
+    justify-content: flex-start;
+    position: relative;
+    bottom: -698.7px;
+    text-align: center;
+    padding: 266.1px;
+}
+
+.my
+{
+    font-size: 44.5px;
+    margin: 6.6px;
+    justify-content: flex-start;
+    position: relative;
+    bottom: -1297.6px;
+    text-align: center;
+    padding-top: 226.2px;
+}
+
+.to
+{
+    font-size: 44.5px;
+    margin: 19.9px;
+    justify-content: flex-start;
+    position: relative;
+    bottom: -1297.6px;
+    text-align: center;
+}
+
+.go {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 59.2px;
+    margin: 0px;
+    border-radius: 53.2px;
+    border-color: coral;
+    border-width: 26.6px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 614.2px;
+    bottom: -432.5px;
+}
+
+footer
+{
+    background-color: rgb(25, 98, 181);
+    padding: 26.6px;
+    text-align: center;
+    font-size: 13.3px;
+    position: relative;
+    bottom: -1262.3px;
+}

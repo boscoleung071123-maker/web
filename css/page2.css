@@ -1,0 +1,438 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#menu {
+    display: flex;
+    justify-content: flex-end;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 33.2px;
+    gap: 33.2px;
+    height: 133px;
+    list-style-type: none;
+    position: relative;
+    left: -19px;
+}
+
+ul#menu li h2 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: 6.6px;
+    left: 0px;
+}
+
+/* UI image */
+body {
+    background-color: rgb(12, 190, 249);
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    padding: 0px;
+    margin: 0px;
+    background-image: url(../Image/pixil-frame-0\ \(2\).png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+html body header h1 a img {
+    justify-content: flex-start;
+}
+
+.logo {
+    position: relative;
+    left: 13.3px;
+    bottom: -43.2px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(25, 98, 181);
+    font-size: 33.2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* background-attachment: scroll;
+    background-repeat: no-repeat;
+    margin: 0px; */
+    width: 1470px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+h1#Start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(109, 47, 255);
+    font-size: 80px;
+    margin: 0px;
+}
+
+h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+    margin-left: 0px;
+    padding: 0%;
+}
+
+article {
+    background-color: rgba(48, 103, 222, 0.587);
+    z-index: 3;
+    width: 1470px;
+    height: 7600px;
+    position: relative;
+    backdrop-filter: blur(4px);
+}
+
+#intro {
+    bottom: 300px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#s1 {
+    position: relative;
+    bottom: -190px;
+    text-align: center;
+}
+
+#guide {
+    width: 50%;
+    position: relative;
+    top: -60px;
+}
+
+b {
+    color: rgb(128, 1, 255);
+}
+
+#doit {
+    position: relative;
+    margin: -150px;
+}
+
+/* Atticus */
+#s2 {
+    position: relative;
+    bottom: -400px;
+    padding-top: 200px;
+    left: 15px;
+    width: 1455px;
+}
+
+#atticus {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: 32px;
+    bottom: 45px;
+    width: 90px;
+}
+
+#attpic {
+    border: 14px solid brown;
+    border-radius: 40px;
+    position: relative;
+    left: 1130px;
+    bottom: 340px;
+}
+
+#disatt {
+    position: relative;
+    bottom: 500px;
+    width: 1200px;
+    left: 12px;
+}
+
+#camera {
+    position: relative;
+    top: -715px;
+    left: 1180px;
+}
+
+#arr {
+    position: relative;
+    top: -520px;
+    left: 20px;
+}
+
+/* Calvin */
+#s3 {
+    position: relative;
+    bottom: 300px;
+    padding-top: 200px;
+    width: 1455px;
+}
+
+#second {
+    text-align: end;
+    position: relative;
+    left: -15px;
+
+}
+
+#calvin {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: -30px;
+    bottom: 60px;
+    text-align: end;
+}
+
+#calpic {
+    border: 14px solid rgb(91, 0, 195);
+    border-radius: 40px;
+    position: relative;
+    left: 15px;
+    bottom: 340px;
+}
+
+#discal {
+    position: relative;
+    bottom: 510px;
+    width: 1200px;
+    left: 240px;
+    text-align: end;
+}
+
+#camera2 {
+    position: relative;
+    top: -740px;
+    left: -40px;
+}
+
+#arr2 {
+    position: relative;
+    top: -540px;
+    left: 1350px;
+}
+
+/* King */
+#s4 {
+    position: relative;
+    bottom: 1000px;
+    padding-top: 200px;
+    left: 15px;
+    width: 1455px;
+}
+
+#king {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: 32px;
+    bottom: 50px;
+    width: 90px;
+}
+
+#kingpic {
+    border: 14px solid rgb(255, 251, 0);
+    border-radius: 40px;
+    position: relative;
+    left: 1130px;
+    bottom: 340px;
+}
+
+#disking {
+    position: relative;
+    bottom: 510px;
+    width: 1200px;
+    left: 12px;
+}
+
+#camera3 {
+    position: relative;
+    top: -705px;
+    left: 1180px;
+}
+
+#arr3 {
+    position: relative;
+    top: -520px;
+    left: 20px;
+}
+
+/* Michael */
+#s5 {
+    position: relative;
+    bottom: 1600px;
+    padding-top: 170px;
+    width: 1455px;
+}
+
+#fourth {
+    text-align: end;
+    position: relative;
+    left: -15px;
+
+}
+
+#michael {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: -30px;
+    bottom: 50px;
+    text-align: end;
+}
+
+#micpic {
+    border: 14px solid rgb(0, 195, 13);
+    border-radius: 40px;
+    position: relative;
+    left: 15px;
+    bottom: 340px;
+}
+
+#dismic {
+    position: relative;
+    bottom: 530px;
+    width: 1200px;
+    left: 240px;
+    text-align: end;
+}
+
+#camera4 {
+    position: relative;
+    top: -750px;
+    left: -20px;
+}
+
+#arr4 {
+    position: relative;
+    top: -550px;
+    left: 1350px;
+}
+
+/* Yoyo */
+#s6 {
+    position: relative;
+    bottom: 2350px;
+    padding-top: 200px;
+    left: 15px;
+    width: 1455px;
+}
+
+#yoyo {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: 32px;
+    bottom: 60px;
+    width: 90px;
+}
+
+#yoyopic {
+    border: 14px solid rgb(0, 0, 0);
+    border-radius: 40px;
+    position: relative;
+    left: 1130px;
+    bottom: 340px;
+}
+
+#disyoyo {
+    position: relative;
+    bottom: 560px;
+    width: 1200px;
+    left: 12px;
+}
+
+#camera5 {
+    position: relative;
+    top: -725px;
+    left: 1240px;
+}
+
+#arr5 {
+    position: relative;
+    top: -570px;
+    left: 20px;
+}
+
+/* Bosco */
+#s7 {
+    position: relative;
+    bottom: 2900px;
+    padding-top: 170px;
+    width: 1455px;
+}
+
+#sixth {
+    text-align: end;
+    position: relative;
+    left: -15px;
+
+}
+
+#bosco {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: -30px;
+    bottom: 80px;
+    text-align: end;
+}
+
+#bospic {
+    border: 14px solid rgb(0, 195, 13);
+    border-radius: 40px;
+    position: relative;
+    left: 15px;
+    bottom: 340px;
+}
+
+#disbos {
+    position: relative;
+    bottom: 660px;
+    width: 1200px;
+    left: 240px;
+    text-align: end;
+}
+
+#camera6 {
+    position: relative;
+    top: -950px;
+    left: -20px;
+}
+
+#arr6 {
+    position: relative;
+    top: -640px;
+    left: 1350px;
+}
+
+#s8 {
+    position: relative;
+    bottom: 3600px;
+    padding-top: 204px;
+    width: 1455px;
+    text-align: center;
+}
+
+#us {
+    border: 14px solid rgb(246, 246, 246);
+    border-radius: 0px;
+    position: relative;
+}
+
+#climax {
+    position: relative;
+    left: 780px;
+    top: -770px;
+    color: rgb(179, 76, 3);
+    width: 600px;
+}
+
+footer
+{
+    background-color: rgb(25, 98, 181);
+    text-align: center;
+    font-size: 13.3px;
+    position: relative;
+    padding-top: 20px;
+}

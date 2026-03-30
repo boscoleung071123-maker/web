@@ -1,0 +1,250 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#menu {
+    display: flex;
+    justify-content: flex-end;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 33.2px;
+    gap: 33.2px;
+    height: 133px;
+    list-style-type: none;
+    position: relative;
+    left: -19px;
+}
+
+ul#menu li h2 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    position: relative;
+    bottom: 6.6px;
+    left: 0px;
+}
+
+/* UI image */
+body {
+    background-color: rgb(12, 190, 249);
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    padding: 0px;
+    margin: 0px;
+    background-image: url(../Image/gang.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+html body header h1 a img {
+    justify-content: flex-start;
+}
+
+.logo {
+    position: relative;
+    left: 13.3px;
+    bottom: -43.2px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(25, 98, 181);
+    font-size: 33.2px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    /* background-attachment: scroll;
+    background-repeat: no-repeat;
+    margin: 0px; */
+    width: 1470px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+h1#Start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(109, 47, 255);
+    font-size: 80px;
+    margin: 0px;
+}
+
+h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    margin: 0px;
+    padding: 0%;
+}
+
+article {
+    background-color: rgba(48, 103, 222, 0.587);
+    z-index: 3;
+    width: 1470px;
+    height: 3600px;
+    position: relative;
+    backdrop-filter: blur(4px);
+}
+
+#s1
+{
+    text-align: center;
+    position: relative;
+    bottom: -250px;
+}
+
+.start {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 126.4px;
+    margin: 0px;
+    border-radius: 119.7px;
+    border-color: coral;
+    border-width: 59.8px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 510px;
+    bottom: -299.4px;
+}
+
+#s2 {
+    position: relative;
+    bottom: -400px;
+    padding-top: 0px;
+    left: 15px;
+    width: 1455px;
+}
+
+#name {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: 30px;
+    bottom: -250px;
+    width: 600px;
+}
+
+#homemade {
+    border: 14px solid rgb(255, 255, 255);
+    position: relative;
+    left: 920px;
+    bottom: -120px;
+}
+
+.go1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 59.2px;
+    margin: 0px;
+    border-radius: 53.2px;
+    border-color: coral;
+    border-width: 26.6px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 620px;
+    bottom: -432.5px;
+}
+
+#s3
+{
+    position: relative;
+    bottom: -400px;
+    padding-top: 0px;
+    width: 1455px;
+    text-align: end;
+}
+
+#faith {
+    border: 14px solid rgb(255, 255, 255);
+    position: relative;
+    left: -970px;
+    bottom: -110px;
+}
+
+#goal {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 90px;
+    position: relative;
+    left: 820px;
+    bottom: -290px;
+    width: 600px;
+}
+
+#hope 
+{
+    position: relative;
+    left: -20px;
+}
+
+.go2 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 59.2px;
+    margin: 0px;
+    border-radius: 53.2px;
+    border-color: coral;
+    border-width: 26.6px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 670px;
+    bottom: -432.5px;
+}
+
+#s4
+{
+    position: relative;
+    bottom: -400px;
+    padding-top: 0px;
+    width: 1455px;
+    text-align: center;
+}
+
+#villain {
+    border: 14px solid rgb(255, 255, 255);
+    position: relative;
+    left: -250px;
+    bottom: -316px;
+}
+
+#trip {
+    border: 14px solid rgb(255, 255, 255);
+    position: relative;
+    left: 260px;
+    bottom: -320px;
+}
+
+#gofake {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    position: relative;
+    left: 430px;
+    bottom: -290px;
+    width: 600px;
+}
+
+.go3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(0, 72, 154);
+    font-size: 59.2px;
+    margin: 0px;
+    border-radius: 53.2px;
+    border-color: coral;
+    border-width: 26.6px;
+    padding: 1.9px 6.6px;
+    position: relative;
+    left: 535px;
+    bottom: -432.5px;
+}
+
+footer
+{
+    background-color: rgb(25, 98, 181);
+    text-align: center;
+    font-size: 13.3px;
+    position: relative;
+    padding-top: 20px;
+}
+
